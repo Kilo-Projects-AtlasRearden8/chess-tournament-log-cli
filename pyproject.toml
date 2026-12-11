@@ -1,0 +1,12 @@
+[project]
+name = "chess-tournament-log"
+version = "1.0.0"
+description = "Local-first CLI for chess players to log tournament games, opponents, time controls, and results with JSON storage and CSV export."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+chess-log = "chess_tournament_log.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,6 @@
+Problem: Chess players who play over-the-board tournaments forget their game results, opponents' names, time controls, and ratings after the event. Real example: Dylan plays in a Saturday Swiss tournament at his local club, plays 5 games, and a week later cannot recall which opponent he drew with in round 3 or whether he gained or lost rating points, so he has no accurate record to study or enter into chess.com/Lichess.
+Who: Adult club and tournament chess players (USCF/FIDE rated or unrated) who keep paper score sheets.
+Today: They write moves and results on paper score sheets, then lose or misfile the sheets, or rely on memory, which is inaccurate and makes tracking progress over time impossible.
+Alternatives: (1) Lichess/chess.com game entry — requires re-entering moves online, only covers online or manually entered OTB games, and is not local-first; (2) generic spreadsheet score tracking — requires manual setup, no CSV export tailored to chess, no rating math, and no offline JSON storage.
+Why this wins: A tiny Python CLI that stores games locally in JSON, computes score and rating-change math automatically, and exports CSV — no internet, no accounts, no accounts required, built for OTB tournament players.
+VERDICT: BUILD
